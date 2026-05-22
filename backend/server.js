@@ -23,6 +23,7 @@ app.use('/api/services', require('./routes/services'));
 app.use('/api/attendance', require('./routes/attendance'));
 app.use('/api/smena', require('./routes/smena'));
 app.use('/api/admin', require('./routes/admin'));
+app.use('/api/users', require('./routes/users'));
 
 // FitOS / KiGo platform admin
 app.use('/api/fitos/regions',  require('./routes/fitos/regions'));
